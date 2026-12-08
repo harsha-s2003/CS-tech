@@ -39,9 +39,7 @@ function field(string $name, int $max = 300): string
     return function_exists('mb_substr') ? mb_substr($value, 0, $max) : substr($value, 0, $max);
 }
 
-// Adds the submission as a row in the Google Sheet, through the sheet's Apps Script web app
-// (its code: mail/google-apps-script.js). True only when the script answers {"success": true};
-// otherwise the reason is written to the error log.
+
 function save_to_sheet(string $url, string $secret, array $fields): bool
 {
     if (!function_exists('curl_init')) {
