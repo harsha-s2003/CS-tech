@@ -15,10 +15,12 @@
             if (m) document.write('<base href="' + m[1] + '">');
         })();
     </script>
+    <!-- Hero image (largest element on screen): load it first. Keep in sync with the hero background. -->
+    <link rel="preload" as="image" href="img/case-studies/banner.webp" fetchpriority="high">
     <!-- Shared CSS + tracking: HEAD part of includes/header.html -->
     <script src="/js/head.js"></script>
-    <title>Engineering &amp; Geospatial Case Studies | CS TECH Ai</title>
-    <meta name="description" content="Explore CS TECH Ai projects across geospatial, mobility and emerging technology, with client challenges, technical approaches and delivery details.">
+    <title>Case Studies | Geospatial &amp; Engineering | CS TECH Ai</title>
+    <meta name="description" content="Explore CS TECH Ai case studies across geospatial, BIM, power, water, transportation, mobility and manufacturing engineering projects.">
     <meta name="keywords" content="engineering geospatial case studies">
 </head>
 
@@ -34,11 +36,9 @@
                 <div class="row">
                     <div class="col-lg-7 col-xl-6">
                         <div class="hero-content">
-                            <h1 class="gcc-hero-eyebrow"><span class="gcc-hero-dash"></span>Engineering &amp; Geospatial Case Studies</h1>
+                            <h1 class="gcc-hero-eyebrow"><span class="gcc-hero-dash"></span>Case Studies</h1>
                             <h2 class="hero-title about-hero-title">Case Studies</h2>
-                            <p class="gcc-hero-sub">Explore in-depth success stories, strategic solutions, and
-                                real-world impact through our featured projects &ndash; showcasing how we solve complex
-                                challenges and deliver measurable results across industries.</p>
+                            <p class="gcc-hero-sub">Explore CS TECH Ai case studies showcasing geospatial, engineering and digital delivery across water, power, transportation, AEC, mobility and manufacturing projects.</p>
                             <a href="#case-list" class="btn hero-btn">Explore Case Studies <i
                                     class="bi bi-arrow-down ms-1"></i></a>
                         </div>

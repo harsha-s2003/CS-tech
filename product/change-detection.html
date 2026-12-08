@@ -8,6 +8,8 @@
     <script>location.replace('products.html');</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Change Detection - CS TECH Ai</title>
+    <!-- Hero image (largest element on screen): load it first. Keep in sync with the hero background. -->
+    <link rel="preload" as="image" href="../img/change-detection-banner.webp" fetchpriority="high">
     <!-- Shared CSS + tracking: HEAD part of includes/header.html -->
     <script src="../js/head.js"></script>
 </head>
@@ -61,7 +63,7 @@
             <div class="row g-4">
                 <div class="col-md-6 col-lg-4">
                     <div class="cd-cap-card">
-                        <div class="cd-cap-icon"><img src="../img/icons/prod-settings-1.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="cd-cap-icon"><img src="../img/icons/prod-settings-1.svg" alt="Automated Change Detection" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Automated Change Detection</h5>
                             <p>Detect visible changes across time-series imagery using rule-based and analytical workflows.</p>
@@ -70,7 +72,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="cd-cap-card">
-                        <div class="cd-cap-icon"><img src="../img/icons/prod-compare.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="cd-cap-icon"><img src="../img/icons/prod-compare.svg" alt="Multi-Temporal Image Comparison" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Multi-Temporal Image Comparison</h5>
                             <p>Compare imagery from different dates to identify land, asset or environmental changes.</p>
@@ -79,7 +81,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="cd-cap-card">
-                        <div class="cd-cap-icon"><img src="../img/icons/prod-feature-analysis.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="cd-cap-icon"><img src="../img/icons/prod-feature-analysis.svg" alt="Feature-Level Analysis" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Feature-Level Analysis</h5>
                             <p>Track changes in specific features such as buildings, roads, vegetation, water bodies or site boundaries.</p>
@@ -88,7 +90,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="cd-cap-card">
-                        <div class="cd-cap-icon"><img src="../img/icons/prod-map.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="cd-cap-icon"><img src="../img/icons/prod-map.svg" alt="Geospatial Visualization" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Geospatial Visualization</h5>
                             <p>View detected changes clearly through map-based outputs, overlays and intuitive geospatial layers.</p>
@@ -97,7 +99,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="cd-cap-card">
-                        <div class="cd-cap-icon"><img src="../img/icons/prod-alert-monitoring.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="cd-cap-icon"><img src="../img/icons/prod-alert-monitoring.svg" alt="Alert &amp; Monitoring Workflows" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Alert &amp; Monitoring Workflows</h5>
                             <p>Support periodic monitoring and exception-based tracking for faster operational response.</p>
@@ -106,7 +108,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="cd-cap-card">
-                        <div class="cd-cap-icon"><img src="../img/icons/prod-decision-ready.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="cd-cap-icon"><img src="../img/icons/prod-decision-ready.svg" alt="Decision-Ready Outputs" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Decision-Ready Outputs</h5>
                             <p>Generate clear outputs that support planning, reporting, verification and field action.</p>
@@ -126,7 +128,7 @@
             <div class="cd-steps">
                 <div class="cd-step">
                     <div class="cd-step-head">
-                        <div class="cd-step-icon"><i class="svg-icon icon-prod-web" style="width:40px"></i></div>
+                        <div class="cd-step-icon"><i class="svg-icon" style="--icon:url('../img/icons/prod-web.svg'); width:40px"></i></div>
                         <span class="cd-step-no">01</span>
                     </div>
                     <h5>Multi-Source Data</h5>
@@ -136,7 +138,7 @@
 
                 <div class="cd-step">
                     <div class="cd-step-head">
-                        <div class="cd-step-icon"><i class="svg-icon icon-prod-pre-processing" style="width:40px"></i></div>
+                        <div class="cd-step-icon"><i class="svg-icon" style="--icon:url('../img/icons/prod-pre-processing.svg'); width:40px"></i></div>
                         <span class="cd-step-no">02</span>
                     </div>
                     <h5>Pre-Processing</h5>
@@ -146,7 +148,7 @@
 
                 <div class="cd-step">
                     <div class="cd-step-head">
-                        <div class="cd-step-icon"><i class="svg-icon icon-prod-ai-analysis" style="width:40px"></i></div>
+                        <div class="cd-step-icon"><i class="svg-icon" style="--icon:url('../img/icons/prod-ai-analysis.svg'); width:40px"></i></div>
                         <span class="cd-step-no">03</span>
                     </div>
                     <h5>AI Analysis</h5>
@@ -156,7 +158,7 @@
 
                 <div class="cd-step">
                     <div class="cd-step-head">
-                        <div class="cd-step-icon"><i class="svg-icon icon-prod-review-and-validate" style="width:40px"></i></div>
+                        <div class="cd-step-icon"><i class="svg-icon" style="--icon:url('../img/icons/prod-review-and-validate.svg'); width:40px"></i></div>
                         <span class="cd-step-no">04</span>
                     </div>
                     <h5>Review &amp; Validate</h5>
@@ -166,7 +168,7 @@
 
                 <div class="cd-step">
                     <div class="cd-step-head">
-                        <div class="cd-step-icon"><i class="svg-icon icon-box" style="width:40px"></i></div>
+                        <div class="cd-step-icon"><i class="svg-icon" style="--icon:url('../img/icons/box.svg'); width:40px"></i></div>
                         <span class="cd-step-no">05</span>
                     </div>
                     <h5>Reports &amp; Integrate</h5>

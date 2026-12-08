@@ -4,10 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hero image (largest element on screen): load it first. Keep in sync with the hero background. -->
+    <link rel="preload" as="image" href="../img/service/data-acquisition-banner-new.webp" fetchpriority="high">
     <!-- Shared CSS + tracking: HEAD part of includes/header.html -->
     <script src="../js/head.js"></script>
-    <title>Geospatial Data Acquisition Services</title>
-    <meta name="description" content="Capture accurate spatial data with satellite imagery, UAV surveys, LiDAR and terrestrial scanning for infrastructure, land and utility projects.">
+    <title>Geospatial Data Acquisition Services | CS TECH Ai</title>
+    <meta name="description" content="Capture accurate geospatial data with satellite imagery, UAV surveys, LiDAR and terrestrial data acquisition for infrastructure, land and utility projects.">
     <link rel="canonical" href="https://cstech.ai/services/data-acquisition">
     <meta name="keywords" content="geospatial data acquisition">
 </head>
@@ -31,14 +33,7 @@
                                 Capturing the World.<br>
                                 Enabling Better Decisions.
                             </h2>
-                            <p class="hero-sub">
-                                CS TECH Ai delivers geospatial data acquisition services
-                                using satellite imagery, aerial and UAV technologies, LiDAR
-                                and terrestrial data capture. Our capabilities provide the
-                                accurate spatial information required for infrastructure
-                                development, utility management, land administration
-                                and engineering applications.
-                            </p>
+                            <p class="hero-sub">CS TECH Ai delivers geospatial data acquisition services using satellite imagery, aerial and UAV technologies, LiDAR and terrestrial data capture for infrastructure, land and utility projects.</p>
                             <a href="#contact" class="btn hero-btn">
                                 Talk to Our Experts <i class="bi bi-arrow-right ms-2"></i>
                             </a>
@@ -63,11 +58,11 @@
                 <!-- Card 1 -->
                 <div class="col-lg-6">
                     <div class="da-cap-card">
-                        <div class="da-cap-img" style="background-image:url('../img/da-satellite.jpg')"></div>
+                        <div class="da-cap-img" style="background-image:url('../img/da-satellite.webp')"></div>
                         
                         <div class="da-cap-body">
                             <div class="da-cap-head">
-                                <div class="da-cap-icon"><img src="../img/icons/satellite.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="da-cap-icon"><img src="../img/icons/satellite.svg" alt="Satellite Imagery Acquisition" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Satellite Imagery Acquisition</h5>
                             </div>
                             <p>We source high-resolution satellite imagery through established global data partnerships, providing geographical information to support infrastructure planning, land management, utility mapping and urban development.</p>
@@ -82,10 +77,10 @@
                 <!-- Card 2 -->
                 <div class="col-lg-6">
                     <div class="da-cap-card">
-                        <div class="da-cap-img" style="background-image:url('../img/da-drone.jpg')"></div>
+                        <div class="da-cap-img" style="background-image:url('../img/da-drone.webp')"></div>
                         <div class="da-cap-body">
                             <div class="da-cap-head">
-                                <div class="da-cap-icon"><img src="../img/icons/drone.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="da-cap-icon"><img src="../img/icons/drone.svg" alt="Aerial &amp; UAV Data Acquisition" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Aerial &amp; UAV Data Acquisition</h5>
                             </div>
                             <p>Our aerial and UAV acquisition capabilities support the collection of detailed imagery and spatial information for infrastructure development, geographical mapping and engineering applications.</p>
@@ -100,10 +95,10 @@
                 <!-- Card 3 -->
                 <div class="col-lg-6">
                     <div class="da-cap-card">
-                        <div class="da-cap-img" style="background-image:url('../img/da-mobile.jpg')"></div>
+                        <div class="da-cap-img" style="background-image:url('../img/da-mobile.webp')"></div>
                         <div class="da-cap-body">
                             <div class="da-cap-head">
-                                <div class="da-cap-icon"><img src="../img/icons/mobile-lidar.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="da-cap-icon"><img src="../img/icons/mobile-lidar.svg" alt="Mobile LiDAR Mapping" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Mobile LiDAR Mapping</h5>
                             </div>
                             <p>Our mobile LIDAR acquisition capabilities enable the collection of detailed spatial information along transportation corridors and infrastructure networks, supporting subsequent mapping, modelling and asset analysis.</p>
@@ -118,10 +113,10 @@
                 <!-- Card 4 -->
                 <div class="col-lg-6">
                     <div class="da-cap-card">
-                        <div class="da-cap-img" style="background-image:url('../img/da-terrestrial.jpg')"></div>
+                        <div class="da-cap-img" style="background-image:url('../img/da-terrestrial.webp')"></div>
                         <div class="da-cap-body">
                             <div class="da-cap-head">
-                                <div class="da-cap-icon"><img src="../img/icons/laser-scanning.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="da-cap-icon"><img src="../img/icons/laser-scanning.svg" alt="Terrestrial Laser Scanning" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Terrestrial Laser Scanning</h5>
                             </div>
                             <p>Our terrestrial laser scanning capabilities capture detailed three-dimensional spatial information for buildings, infrastructure and industrial facilities, supporting engineering analysis and digital modelling applications.</p>
@@ -163,28 +158,28 @@
 
                 <div class="am-journey-row">
                     <div class="am-journey-step am-up" data-wm="1">
-                        <div class="am-journey-icon"><img src="../img/icons/checklist.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="am-journey-icon"><img src="../img/icons/checklist.svg" alt="Acquisition Planning" class="stat-icon-raster" style="width:40px"></div>
                         <div class="am-journey-body">
                             <h5>Acquisition Planning</h5>
                             <p>Understanding project objectives, coverage, accuracy requirements and site conditions.</p>
                         </div>
                     </div>
                     <div class="am-journey-step am-down" data-wm="2">
-                        <div class="am-journey-icon"><img src="../img/icons/settings-1.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="am-journey-icon"><img src="../img/icons/settings-1.svg" alt="Technology Selection" class="stat-icon-raster" style="width:40px"></div>
                         <div class="am-journey-body">
                             <h5>Technology Selection</h5>
                             <p>Selecting suitable satellite, aerial, UAV, mobile LIDAR or terrestrial scanning methods.</p>
                         </div>
                     </div>
                     <div class="am-journey-step am-up" data-wm="3">
-                        <div class="am-journey-icon"><img src="../img/icons/map.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="am-journey-icon"><img src="../img/icons/map.svg" alt="Data Acquisition" class="stat-icon-raster" style="width:40px"></div>
                         <div class="am-journey-body">
                             <h5>Data Acquisition</h5>
                             <p>Capturing the required spatial information using the selected technologies and procedures.</p>
                         </div>
                     </div>
                     <div class="am-journey-step am-down" data-wm="4">
-                        <div class="am-journey-icon"><img src="../img/icons/shield.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="am-journey-icon"><img src="../img/icons/shield.svg" alt="Quality Assurance & Delivery" class="stat-icon-raster" style="width:40px"></div>
                         <div class="am-journey-body">
                             <h5>Quality Assurance & Delivery</h5>
                             <p>Checking datasets against defined requirements before handover for further processing and applications.</p>
@@ -205,19 +200,19 @@
             <div class="row my-3">
                 <div class="col-lg-4">
                     <div class="da-industry-pill">
-                    <img src="../img/icons/company.svg" alt="" class="stat-icon-raster" style="width: 30px;">
+                    <img src="../img/icons/company.svg" alt="AEC" class="stat-icon-raster" style="width: 30px;">
                     <span class="text-dark">AEC</span>
                 </div>
                 </div>
                 <div class="col-lg-4">
                     <div class="da-industry-pill">
-                    <img src="../img/icons/crop.svg" alt="" class="stat-icon-raster" style="width: 30px;">
+                    <img src="../img/icons/crop.svg" alt="Land &amp; Natural Resources" class="stat-icon-raster" style="width: 30px;">
                     <span class="text-dark">Land &amp; Natural Resources</span>
                 </div>
                 </div>
                 <div class="col-lg-4">
                      <div class="da-industry-pill">
-                    <img src="../img/icons/electric-tower.svg" alt="" class="stat-icon-raster" style="width:30px;">
+                    <img src="../img/icons/electric-tower.svg" alt="Power &amp; Utilities" class="stat-icon-raster" style="width:30px;">
                     <span class="text-dark">Power &amp; Utilities</span>
                 </div>
                 </div>
@@ -225,19 +220,19 @@
             <div class="row my-3">
                 <div class="col-lg-4">
                      <div class="da-industry-pill">
-                    <img src="../img/icons/telecom.svg" alt="" class="stat-icon-raster" style="width:30px;">
+                    <img src="../img/icons/telecom.svg" alt="Telecommunications" class="stat-icon-raster" style="width:30px;">
                     <span class="text-dark">Telecommunications</span>
                 </div>
                 </div>
                 <div class="col-lg-4">
                      <div class="da-industry-pill">
-                    <img src="../img/icons/transportation.svg" alt="" class="stat-icon-raster" style="width:30px;">
+                    <img src="../img/icons/transportation.svg" alt="Transportation Infrastructure" class="stat-icon-raster" style="width:30px;">
                     <span class="text-dark">Transportation Infrastructure</span>
                 </div>
                 </div>
                 <div class="col-lg-4">
                      <div class="da-industry-pill">
-                    <img src="../img/icons/droplet.svg" alt="" class="stat-icon-raster" style="width:30px;">
+                    <img src="../img/icons/droplet.svg" alt="Water, Wastewater &amp; Water Resources" class="stat-icon-raster" style="width:30px;">
                     <span class="text-dark">Water, Wastewater &amp; Water Resources</span>
                 </div>
                 </div>
@@ -291,7 +286,7 @@
 
             <div class="row g-4" data-mobile-slider>
                 <div class="col-sm-6 col-lg-4">
-                    <div class="case-card" style="background-image:url('../img/da-case-1.jpg')">
+                    <div class="case-card" style="background-image:url('../img/da-case-1.webp')">
                         <div class="case-overlay">
                             <div class="case-body">
                                 <h5>Statewide Spatial Data Infrastructure Using High-Resolution Satellite Imagery</h5>
@@ -302,7 +297,7 @@
                     </div>
                 </div>
                 <div class="col-sm-6 col-lg-4">
-                    <div class="case-card" style="background-image:url('../img/Heritage-conservation.jpg')">
+                    <div class="case-card" style="background-image:url('../img/Heritage-conservation.webp')">
                         <div class="case-overlay">
                             <div class="case-body">
                                 <h5>Heritage Conservation Using BIM-Based Architectural and Structural Modeling</h5>

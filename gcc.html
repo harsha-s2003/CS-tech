@@ -4,9 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hero image (largest element on screen): load it first. Keep in sync with the hero background. -->
+    <link rel="preload" as="image" href="img/gcc/banner-new.webp" fetchpriority="high">
     <!-- Shared CSS + tracking: HEAD part of includes/header.html -->
     <script src="js/head.js"></script>
-    <title>CS TECH Ai | GCC - Engineering Smarter Infrastructure for the GCC</title>
+    <title>Infrastructure Engineering in the GCC | CS TECH Ai</title>
+    <meta name="description" content="CS TECH Ai delivers geospatial, engineering, digital and AI solutions for governments, utilities and infrastructure organisations across the GCC.">
     <link rel="canonical" href="https://cstech.ai/gcc">
 </head>
 
@@ -32,10 +35,7 @@
                             Engineering the Future<br>
                             of GCC Infrastructure
                         </h2>
-                            <p class="gcc-hero-sub">
-                            Delivering integrated Geospatial, Engineering, Digital and AI solutions for
-                            governments, utilities and infrastructure organisations across the GCC.
-                        </p>
+                            <p class="gcc-hero-sub">CS TECH Ai delivers infrastructure engineering across the GCC, providing integrated geospatial, engineering, digital and AI solutions for governments, utilities and infrastructure organisations.</p>
                         <a href="#contact" class="btn hero-btn">
                             Talk to Our GCC Team <i class="bi bi-arrow-right ms-2"></i>
                         </a>
@@ -55,35 +55,35 @@
             <div class="row g-4 text-center">
                 <div class="col-6 col-md-4 col-lg-20">
                     <div class="gcc-stat">
-                        <div class="gcc-stat-icon"><img src="img/icons/calendar.svg" alt="" class="stat-icon-raster"></div>
+                        <div class="gcc-stat-icon"><img src="img/icons/calendar.svg" alt="Experience" class="stat-icon-raster"></div>
                         <h3 class="gcc-stat-number"><span data-count="28">0</span>+ Years</h3>
                         <p class="gcc-stat-label">Experience</p>
                     </div>
                 </div>
                 <div class="col-6 col-md-4 col-lg-20">
                     <div class="gcc-stat">
-                        <div class="gcc-stat-icon"><img src="img/icons/peoples.svg" alt="" class="stat-icon-raster"></div>
+                        <div class="gcc-stat-icon"><img src="img/icons/peoples.svg" alt="Experts" class="stat-icon-raster"></div>
                         <h3 class="gcc-stat-number"><span data-count="1400" data-format="comma">0</span>+</h3>
                         <p class="gcc-stat-label">Experts</p>
                     </div>
                 </div>
                 <div class="col-6 col-md-4 col-lg-20">
                     <div class="gcc-stat">
-                        <div class="gcc-stat-icon"><img src="img/icons/gcc-asset-4.svg" alt="" class="stat-icon-raster"></div>
+                        <div class="gcc-stat-icon"><img src="img/icons/gcc-asset-4.svg" alt="Global Customers" class="stat-icon-raster"></div>
                         <h3 class="gcc-stat-number"><span data-count="200">0</span>+</h3>
                         <p class="gcc-stat-label">Global Customers</p>
                     </div>
                 </div>
                 <div class="col-6 col-md-6 col-lg-20">
                     <div class="gcc-stat">
-                        <div class="gcc-stat-icon"><img src="img/icons/badge.svg" alt="" class="stat-icon-raster"></div>
+                        <div class="gcc-stat-icon"><img src="img/icons/badge.svg" alt="Process Maturity" class="stat-icon-raster"></div>
                         <h3 class="gcc-stat-number">CMMI Level <span data-count="5">0</span></h3>
                         <p class="gcc-stat-label">Process Maturity</p>
                     </div>
                 </div>
                 <div class="col-12 col-md-6 col-lg-20">
                     <div class="gcc-stat">
-                        <div class="gcc-stat-icon"><img src="img/icons/gcc-global-delivery.svg" alt="" class="stat-icon-raster"></div>
+                        <div class="gcc-stat-icon"><img src="img/icons/gcc-global-delivery.svg" alt="Global Delivery" class="stat-icon-raster"></div>
                         <h3 class="gcc-stat-number">Global Delivery</h3>
                         <p class="gcc-stat-label">Capability</p>
                     </div>
@@ -108,7 +108,7 @@
                     <div class="gcc-ind-flip">
                         <div class="flip-inner">
                             <div class="flip-front">
-                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-103.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-103.svg" alt="Enterprise Geospatial &amp; Digital Twins" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Enterprise Geospatial<br>&amp; Digital Twins</h5>
                                 <p>Enterprise geospatial and digital twin solutions for intelligent asset management, planning and lifecycle decision-making across the GCC.</p>
                             </div>
@@ -132,7 +132,7 @@
                     <div class="gcc-ind-flip">
                         <div class="flip-inner">
                             <div class="flip-front">
-                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-104.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-104.svg" alt="Water" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Water</h5>
                                 <p>Engineering design and geospatial solutions to optimize water infrastructure and supporting systems.</p>
                             </div>
@@ -154,7 +154,7 @@
                     <div class="gcc-ind-flip">
                         <div class="flip-inner">
                             <div class="flip-front">
-                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-105.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-105.svg" alt="Energy" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Energy</h5>
                                 <p>Supporting sustainable, accessible energy infrastructure through digital and geospatial intelligence.</p>
                             </div>
@@ -177,7 +177,7 @@
                     <div class="gcc-ind-flip">
                         <div class="flip-inner">
                             <div class="flip-front">
-                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-106.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-106.svg" alt="Transportation" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Transportation</h5>
                                 <p>Digital engineering and asset management solutions for smarter, safer, more connected mobility across the GCC region.</p>
                             </div>
@@ -198,7 +198,7 @@
                     <div class="gcc-ind-flip">
                         <div class="flip-inner">
                             <div class="flip-front">
-                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-107.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-107.svg" alt="Oil &amp; Gas" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Oil &amp; Gas</h5>
                                 <p>Geospatial and digital asset intelligence for upstream, midstream and downstream operations across the GCC.</p>
                             </div>
@@ -219,7 +219,7 @@
                     <div class="gcc-ind-flip">
                         <div class="flip-inner">
                             <div class="flip-front">
-                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-108.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="gcc-ind-icon"><img src="img/icons/gcc-asset-108.svg" alt="AEC &amp; BIM" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>AEC &amp; BIM</h5>
                                 <p>Digital engineering and project collaboration solutions for the GCC&rsquo;s built environment.</p>
                             </div>
@@ -248,7 +248,7 @@
             <div class="row g-4">
                 <div class="col-md-6 col-lg-4">
                     <div class="gcc-why-item">
-                        <div class="gcc-why-icon"><img src="img/icons/gcc-layer-1-2.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="gcc-why-icon"><img src="img/icons/gcc-layer-1-2.svg" alt="Engineering + GeoSpatial + Digital + AI" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Engineering + GeoSpatial +<br>Digital + AI</h5>
                             <p>End-to-end capability across the project lifecycle.</p>
@@ -257,7 +257,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="gcc-why-item">
-                        <div class="gcc-why-icon"><img src="img/icons/gcc-settings-1.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="gcc-why-icon"><img src="img/icons/gcc-settings-1.svg" alt="Proven Delivery Experience" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Proven Delivery Experience</h5>
                             <p>Complex programmes across the GCC and beyond.</p>
@@ -266,7 +266,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="gcc-why-item">
-                        <div class="gcc-why-icon"><img src="img/icons/gcc-asset-4.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="gcc-why-icon"><img src="img/icons/gcc-asset-4.svg" alt="Scalable Global Delivery" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Scalable Global Delivery</h5>
                             <p>Access to 1,400+ experts leveraging global best practices with local relevance.</p>
@@ -275,7 +275,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="gcc-why-item">
-                        <div class="gcc-why-icon"><img src="img/icons/gcc-asset-2.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="gcc-why-icon"><img src="img/icons/gcc-asset-2.svg" alt="Flexible Engagement Models" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Flexible Engagement Models</h5>
                             <p>Consulting, managed services and turnkey delivery to suit GCC requirements.</p>
@@ -284,7 +284,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="gcc-why-item">
-                        <div class="gcc-why-icon"><img src="img/icons/gcc-long-term-partnerships.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="gcc-why-icon"><img src="img/icons/gcc-long-term-partnerships.svg" alt="Long-Term Partnerships" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Long-Term Partnerships</h5>
                             <p>Supporting national and organizational transformation goals with measurable outcomes.</p>
@@ -293,7 +293,7 @@
                 </div>
                 <div class="col-md-6 col-lg-4">
                     <div class="gcc-why-item">
-                        <div class="gcc-why-icon"><img src="img/icons/gcc-secure-data-management.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="gcc-why-icon"><img src="img/icons/gcc-secure-data-management.svg" alt="Secure Data Management" class="stat-icon-raster" style="width:40px"></div>
                         <div>
                             <h5>Secure Data Management</h5>
                             <p>Adherence to international standards and local regulatory requirements for security and compliance.</p>
@@ -325,7 +325,7 @@
                                 25% Faster Project<br>Delivery Schedules
                             </div>
                             <a href="case-studies/digital-project-management-system-for-water-supply-schemes" class="gcc-proven-link">
-                                <span class="gcc-proven-link-icon"><img src="img/icons/gcc-asset-109.svg" alt="" class="stat-icon-raster" style="width:40px"></span>
+                                <span class="gcc-proven-link-icon"><img src="img/icons/gcc-asset-109.svg" alt="Digital Project Management System" class="stat-icon-raster" style="width:40px"></span>
                                 Explore Project <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -341,7 +341,7 @@
                                 30% in NRW Reduction
                             </div>
                             <a href="case-studies/citywide-nrw-reduction-programme" class="gcc-proven-link">
-                                <span class="gcc-proven-link-icon"><img src="img/icons/gcc-asset-109.svg" alt="" class="stat-icon-raster" style="width:40px"></span>
+                                <span class="gcc-proven-link-icon"><img src="img/icons/gcc-asset-109.svg" alt="Citywide NRW Reduction Programme" class="stat-icon-raster" style="width:40px"></span>
                                 Explore Project <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -357,7 +357,7 @@
                                 Accurate 3D Clearance<br>Measurement
                             </div>
                             <a href="case-studies/lidar-based-transportation-corridor-and-clearance-analysis" class="gcc-proven-link">
-                                <span class="gcc-proven-link-icon"><img src="img/icons/gcc-asset-109.svg" alt="" class="stat-icon-raster" style="width:40px"></span>
+                                <span class="gcc-proven-link-icon"><img src="img/icons/gcc-asset-109.svg" alt="LiDAR-Based Transportation Corridor &amp; Clearance Analysis" class="stat-icon-raster" style="width:40px"></span>
                                 Explore Project <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>

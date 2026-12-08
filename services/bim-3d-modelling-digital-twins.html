@@ -4,9 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hero image (largest element on screen): load it first. Keep in sync with the hero background. -->
+    <link rel="preload" as="image" href="../img/service/3d-modelling-digital/banner.webp" fetchpriority="high">
     <!-- Shared CSS + tracking: HEAD part of includes/header.html -->
     <script src="../js/head.js"></script>
-    <title>BIM, 3D Modelling &amp; Digital Twins</title>
+    <title>BIM, 3D Modelling &amp; Digital Twins | CS TECH Ai</title>
     <meta name="description" content="Connect reality capture, BIM, GIS and 3D modelling to create digital assets for design coordination, construction and lifecycle operations.">
     <link rel="canonical" href="https://cstech.ai/services/bim-3d-modelling-digital-twins">
     <meta name="keywords" content="BIM 3D modelling digital twins">
@@ -30,9 +32,7 @@
                             <h2 class="hero-title hero-title-gradient">
                                 Building Intelligent Digital Representations of the Physical World
                             </h2>
-                            <p class="hero-sub">
-                                CS TECH Ai combines reality capture, BIM, GIS and 3D modelling to create accurate digital representations that support design, construction, coordination, asset management and lifecycle operations.
-                            </p>
+                            <p class="hero-sub">CS TECH Ai delivers BIM, 3D modelling and digital twins, combining reality capture, BIM, GIS and 3D modelling to create accurate digital representations for design, construction, coordination and lifecycle operations.</p>
                             <a href="#contact" class="btn hero-btn">
                                 Talk to Our Experts <i class="bi bi-arrow-right ms-2"></i>
                             </a>
@@ -60,7 +60,7 @@
                         <div class="da-cap-img" style="background-image:url('../img/service/Scan-to-BIM.webp')"></div>
                         <div class="da-cap-body">
                             <div class="da-cap-head">
-                                <div class="da-cap-icon"><img src="../img/icons/scan-to-bim.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="da-cap-icon"><img src="../img/icons/scan-to-bim.svg" alt="Scan-to-BIM" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Scan-to-BIM</h5>
                             </div>
                             <p>Convert laser-scan and point-cloud data into accurate parametric BIM models for existing assets and facilities.</p>
@@ -78,7 +78,7 @@
                         <div class="da-cap-img" style="background-image:url('../img/service/3D-BIM-Modelling.webp')"></div>
                         <div class="da-cap-body">
                             <div class="da-cap-head">
-                                <div class="da-cap-icon"><img src="../img/icons/3d-bim-modelling.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="da-cap-icon"><img src="../img/icons/3d-bim-modelling.svg" alt="3D BIM Modelling" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>3D BIM Modelling</h5>
                             </div>
                             <p>Develop coordinated architectural, structural and MEP models supporting design, visualization and project execution.</p>
@@ -96,7 +96,7 @@
                         <div class="da-cap-img" style="background-image:url('../img/service/As-Built.webp')"></div>
                         <div class="da-cap-body">
                             <div class="da-cap-head">
-                                <div class="da-cap-icon"><img src="../img/icons/as-built-digital-reconstruction.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="da-cap-icon"><img src="../img/icons/as-built-digital-reconstruction.svg" alt="As-Built & Digital Reconstruction" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>As-Built & Digital Reconstruction</h5>
                             </div>
                             <p>Create detailed digital records of existing conditions to support renovation, expansion and facility management.</p>
@@ -114,7 +114,7 @@
                         <div class="da-cap-img" style="background-image:url('../img/service/4D-5D-BIM.webp')"></div>
                         <div class="da-cap-body">
                             <div class="da-cap-head">
-                                <div class="da-cap-icon"><img src="../img/icons/4d-5d-bim-simulation.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="da-cap-icon"><img src="../img/icons/4d-5d-bim-simulation.svg" alt="4D/5D BIM & Simulation" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>4D/5D BIM & Simulation</h5>
                             </div>
                             <p>Integrate time and cost with 3D models to improve project planning, monitoring and delivery control.</p>
@@ -132,7 +132,7 @@
                         <div class="da-cap-img" style="background-image:url('../img/service/Clash-detection.webp')"></div>
                         <div class="da-cap-body">
                             <div class="da-cap-head">
-                                <div class="da-cap-icon"><img src="../img/icons/clash-detection-constructability.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="da-cap-icon"><img src="../img/icons/clash-detection-constructability.svg" alt="Clash Detection & Constructability" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Clash Detection & Constructability</h5>
                             </div>
                             <p>Identify spatial conflicts and constructability issues before they affect site execution.</p>
@@ -150,7 +150,7 @@
                         <div class="da-cap-img" style="background-image:url('../img/service/Digital-twin-and-asset-intelligence.webp')"></div>
                         <div class="da-cap-body">
                             <div class="da-cap-head">
-                                <div class="da-cap-icon"><img src="../img/icons/digital-twin-asset-intelligence.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                                <div class="da-cap-icon"><img src="../img/icons/digital-twin-asset-intelligence.svg" alt="Digital Twin & Asset Intelligence" class="stat-icon-raster" style="width:40px"></div>
                                 <h5>Digital Twin & Asset Intelligence</h5>
                             </div>
                             <p>Connect digital records with engineering information and operational data to support monitoring, simulation and lifecycle management.</p>
@@ -193,28 +193,28 @@
 
                 <div class="am-journey-row">
                     <div class="am-journey-step am-up" data-wm="1">
-                        <div class="am-journey-icon"><img src="../img/icons/database.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="am-journey-icon"><img src="../img/icons/database.svg" alt="Capture & Data Preparation" class="stat-icon-raster" style="width:40px"></div>
                         <div class="am-journey-body">
                             <h5>Capture & Data Preparation</h5>
                             <p>Use laser scanning, LiDAR, imagery and existing project data to establish accurate as-is conditions.</p>
                         </div>
                     </div>
                     <div class="am-journey-step am-down" data-wm="2">
-                        <div class="am-journey-icon"><img src="../img/icons/settings-1.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="am-journey-icon"><img src="../img/icons/settings-1.svg" alt="Model Development" class="stat-icon-raster" style="width:40px"></div>
                         <div class="am-journey-body">
                             <h5>Model Development</h5>
                             <p>Convert point clouds and engineering information into structured BIM, GIS and 3D models.</p>
                         </div>
                     </div>
                     <div class="am-journey-step am-up" data-wm="3">
-                        <div class="am-journey-icon"><img src="../img/icons/coordination-validation.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="am-journey-icon"><img src="../img/icons/coordination-validation.svg" alt="Coordination & Validation" class="stat-icon-raster" style="width:40px"></div>
                         <div class="am-journey-body">
                             <h5>Coordination & Validation</h5>
                             <p>Perform clash detection, constructability reviews, design coordination and model validation.</p>
                         </div>
                     </div>
                     <div class="am-journey-step am-down" data-wm="4">
-                        <div class="am-journey-icon"><img src="../img/icons/integration-lifecycle-enablement.svg" alt="" class="stat-icon-raster" style="width:40px"></div>
+                        <div class="am-journey-icon"><img src="../img/icons/integration-lifecycle-enablement.svg" alt="Integration & Lifecycle Enablement" class="stat-icon-raster" style="width:40px"></div>
                         <div class="am-journey-body">
                             <h5>Integration & Lifecycle Enablement</h5>
                             <p>Connect models with asset, project and operational information for ongoing planning, monitoring and management.</p>
@@ -235,19 +235,19 @@
             <div class="row my-3">
                 <div class="col-lg-4">
                     <div class="da-industry-pill">
-                    <img src="../img/icons/aec.svg" alt="" class="stat-icon-raster" style="width: 30px;">
+                    <img src="../img/icons/aec.svg" alt="AEC" class="stat-icon-raster" style="width: 30px;">
                     <span class="text-dark">AEC</span>
                 </div>
                 </div>
                 <div class="col-lg-4">
                     <div class="da-industry-pill">
-                    <img src="../img/icons/industrial-manufacturing.svg" alt="" class="stat-icon-raster" style="width: 30px;">
+                    <img src="../img/icons/industrial-manufacturing.svg" alt="Industrial &amp; Manufacturing" class="stat-icon-raster" style="width: 30px;">
                     <span class="text-dark">Industrial &amp; Manufacturing</span>
                 </div>
                 </div>
                 <div class="col-lg-4">
                      <div class="da-industry-pill">
-                    <img src="../img/icons/power-energy.svg" alt="" class="stat-icon-raster" style="width:30px;">
+                    <img src="../img/icons/power-energy.svg" alt="Power &amp; Utilities" class="stat-icon-raster" style="width:30px;">
                     <span class="text-dark">Power &amp; Utilities</span>
                 </div>
                 </div>
@@ -255,19 +255,19 @@
             <div class="row my-3">
                 <div class="col-lg-4">
                      <div class="da-industry-pill">
-                    <img src="../img/icons/transportation.svg" alt="" class="stat-icon-raster" style="width:30px;">
+                    <img src="../img/icons/transportation.svg" alt="Transportation Infrastructure" class="stat-icon-raster" style="width:30px;">
                     <span class="text-dark">Transportation Infrastructure</span>
                 </div>
                 </div>
                 <div class="col-lg-4">
                      <div class="da-industry-pill">
-                    <img src="../img/icons/water-wastewater.svg" alt="" class="stat-icon-raster" style="width:30px;">
+                    <img src="../img/icons/water-wastewater.svg" alt="Water, Wastewater &amp; Water Resources" class="stat-icon-raster" style="width:30px;">
                     <span class="text-dark">Water, Wastewater &amp; Water Resources</span>
                 </div>
                 </div>
                 <div class="col-lg-4">
                      <div class="da-industry-pill">
-                    <img src="../img/icons/oil-gas.svg" alt="" class="stat-icon-raster" style="width:30px;">
+                    <img src="../img/icons/oil-gas.svg" alt="Oil &amp; Gas" class="stat-icon-raster" style="width:30px;">
                     <span class="text-dark">Oil &amp; Gas</span>
                 </div>
                 </div>
