@@ -1,0 +1,49 @@
+[Wed Dec 09 16:00:44.599354 2026] [mpm_winnt:notice] [pid 14824:tid 440] AH00455: Apache/2.4.71 (Win64) PHP/8.4.28 configured -- resuming normal operations
+[Wed Dec 09 16:00:44.599354 2026] [mpm_winnt:notice] [pid 14824:tid 440] AH00456: Apache Lounge VS18 Server built: Nov 11 2026 08:56:23
+[Wed Dec 09 16:00:44.599354 2026] [core:notice] [pid 14824:tid 440] AH00094: Command line: 'D:/xampp/apache/bin/httpd.exe -d D:/xampp/apache -f D:/xampp/htdocs/CS-tech/CS-tech/.claude/local-httpd.conf'
+[Wed Dec 09 16:00:44.673756 2026] [mpm_winnt:notice] [pid 14824:tid 440] AH00418: Parent: Created child process 25680
+[Wed Dec 09 16:00:47.643573 2026] [mpm_winnt:notice] [pid 25680:tid 460] AH00354: Child: Starting 64 worker threads.
+[Wed Dec 09 16:11:07.720452 2026] [core:warn] [pid 18224:tid 424] AH00098: pid file D:/xampp/htdocs/CS-tech/CS-tech/.claude/local-apache-logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 09 16:11:07.805352 2026] [mpm_winnt:notice] [pid 18224:tid 424] AH00455: Apache/2.4.71 (Win64) PHP/8.4.28 configured -- resuming normal operations
+[Wed Dec 09 16:11:07.805352 2026] [mpm_winnt:notice] [pid 18224:tid 424] AH00456: Apache Lounge VS18 Server built: Nov 11 2026 08:56:23
+[Wed Dec 09 16:11:07.805352 2026] [core:notice] [pid 18224:tid 424] AH00094: Command line: 'D:\\xampp\\apache\\bin\\httpd.exe -d D:/xampp/apache -f D:/xampp/htdocs/CS-tech/CS-tech/.claude/local-httpd.conf'
+[Wed Dec 09 16:11:07.816100 2026] [mpm_winnt:notice] [pid 18224:tid 424] AH00418: Parent: Created child process 16060
+[Wed Dec 09 16:11:08.931447 2026] [mpm_winnt:notice] [pid 16060:tid 428] AH00354: Child: Starting 64 worker threads.
+[Wed Dec 09 16:39:22.733344 2026] [mpm_winnt:crit] [pid 16060:tid 428] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Dec 09 16:39:22.735344 2026] [mpm_winnt:warn] [pid 16060:tid 4] (OS 995)The I/O operation has been aborted because of either a thread exit or an application request.  : AH00341: winnt_accept: Asynchronous AcceptEx failed.
+[Wed Dec 09 16:39:28.529674 2026] [core:warn] [pid 19644:tid 452] AH00098: pid file D:/xampp/htdocs/CS-tech/CS-tech/.claude/local-apache-logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 09 16:39:28.868308 2026] [mpm_winnt:notice] [pid 19644:tid 452] AH00455: Apache/2.4.71 (Win64) PHP/8.4.28 configured -- resuming normal operations
+[Wed Dec 09 16:39:28.868308 2026] [mpm_winnt:notice] [pid 19644:tid 452] AH00456: Apache Lounge VS18 Server built: Nov 11 2026 08:56:23
+[Wed Dec 09 16:39:28.868308 2026] [core:notice] [pid 19644:tid 452] AH00094: Command line: 'D:/xampp/apache/bin/httpd.exe -d D:/xampp/apache -f D:/xampp/htdocs/CS-tech/CS-tech/.claude/local-httpd.conf'
+[Wed Dec 09 16:39:28.957863 2026] [mpm_winnt:notice] [pid 19644:tid 452] AH00418: Parent: Created child process 11004
+[Wed Dec 09 16:39:33.881629 2026] [mpm_winnt:notice] [pid 11004:tid 448] AH00354: Child: Starting 64 worker threads.
+[Wed Dec 09 16:40:28.419340 2026] [php:notice] [pid 11004:tid 1164] [client 127.0.0.1:55187] CS TECH website form: duplicate enquiry ENQ-20261209-3207C9 - email not sent again
+[Wed Dec 09 16:40:40.677904 2026] [php:notice] [pid 11004:tid 1164] [client 127.0.0.1:55194] CS TECH website form: email not sent (ENQ-20261209-60D8D8) - SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server SMTP code: 10061 Additional SMTP info: No connection could be made because the target machine actively refused it
+[Wed Dec 09 16:40:40.988329 2026] [php:notice] [pid 11004:tid 1164] [client 127.0.0.1:55198] CS TECH website form: not saved to Google Sheet - mock sheet failure
+[Wed Dec 09 16:40:43.012944 2026] [php:notice] [pid 11004:tid 1164] [client 127.0.0.1:55198] CS TECH website form: email not sent (ENQ-20261209-36E76B) - SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server SMTP code: 10061 Additional SMTP info: No connection could be made because the target machine actively refused it
+[Wed Dec 09 16:58:36.527641 2026] [core:warn] [pid 23020:tid 440] AH00098: pid file D:/xampp/htdocs/CS-tech/CS-tech/.claude/local-apache-logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 09 16:58:37.022350 2026] [mpm_winnt:notice] [pid 23020:tid 440] AH00455: Apache/2.4.71 (Win64) PHP/8.4.28 configured -- resuming normal operations
+[Wed Dec 09 16:58:37.022412 2026] [mpm_winnt:notice] [pid 23020:tid 440] AH00456: Apache Lounge VS18 Server built: Nov 11 2026 08:56:23
+[Wed Dec 09 16:58:37.022412 2026] [core:notice] [pid 23020:tid 440] AH00094: Command line: 'D:/xampp/apache/bin/httpd.exe -d D:/xampp/apache -f D:/xampp/htdocs/CS-tech/CS-tech/.claude/local-httpd.conf'
+[Wed Dec 09 16:58:37.105594 2026] [mpm_winnt:notice] [pid 23020:tid 440] AH00418: Parent: Created child process 18860
+[Wed Dec 09 16:58:41.743223 2026] [mpm_winnt:notice] [pid 18860:tid 448] AH00354: Child: Starting 64 worker threads.
+[Wed Dec 09 16:59:29.142297 2026] [php:notice] [pid 18860:tid 1156] [client 127.0.0.1:55895] CS TECH website form: email not sent (ENQ-20261209-328E32) - SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server SMTP code: 10061 Additional SMTP info: No connection could be made because the target machine actively refused it, referer: http://localhost:8080/
+[Wed Dec 09 17:26:36.550980 2026] [mpm_winnt:crit] [pid 18860:tid 448] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Dec 09 17:26:36.550980 2026] [mpm_winnt:warn] [pid 18860:tid 1268] (OS 995)The I/O operation has been aborted because of either a thread exit or an application request.  : AH00341: winnt_accept: Asynchronous AcceptEx failed.
+[Wed Dec 09 17:26:39.776175 2026] [core:warn] [pid 19160:tid 440] AH00098: pid file D:/xampp/htdocs/CS-tech/CS-tech/.claude/local-apache-logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 09 17:26:39.896107 2026] [mpm_winnt:notice] [pid 19160:tid 440] AH00455: Apache/2.4.71 (Win64) PHP/8.4.28 configured -- resuming normal operations
+[Wed Dec 09 17:26:39.896107 2026] [mpm_winnt:notice] [pid 19160:tid 440] AH00456: Apache Lounge VS18 Server built: Nov 11 2026 08:56:23
+[Wed Dec 09 17:26:39.896107 2026] [core:notice] [pid 19160:tid 440] AH00094: Command line: 'D:/xampp/apache/bin/httpd.exe -d D:/xampp/apache -f D:/xampp/htdocs/CS-tech/CS-tech/.claude/local-httpd.conf'
+[Wed Dec 09 17:26:39.905140 2026] [mpm_winnt:notice] [pid 19160:tid 440] AH00418: Parent: Created child process 22808
+[Wed Dec 09 17:26:41.475359 2026] [mpm_winnt:notice] [pid 22808:tid 452] AH00354: Child: Starting 64 worker threads.
+[Wed Dec 09 17:26:50.890148 2026] [authz_core:error] [pid 22808:tid 1176] [client 127.0.0.1:56578] AH01630: client denied by server configuration: D:/xampp/htdocs/CS-tech/CS-tech/mail/smtp-config.php
+[Wed Dec 09 17:26:51.166977 2026] [authz_core:error] [pid 22808:tid 1176] [client 127.0.0.1:56580] AH01630: client denied by server configuration: D:/xampp/htdocs/CS-tech/CS-tech/mail/smtp-config.example.php
+[Wed Dec 09 17:26:51.428053 2026] [authz_core:error] [pid 22808:tid 1176] [client 127.0.0.1:56582] AH01630: client denied by server configuration: D:/xampp/htdocs/CS-tech/CS-tech/mail/mail-config.php
+[Wed Dec 09 17:27:35.066490 2026] [php:notice] [pid 22808:tid 1176] [client 127.0.0.1:56599] CS TECH website form: email not sent (ENQ-20261209-F6F408) - SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server SMTP code: 10061 Additional SMTP info: No connection could be made because the target machine actively refused it
+[Thu Dec 10 11:15:14.928607 2026] [core:warn] [pid 25484:tid 448] AH00098: pid file D:/xampp/htdocs/CS-tech/CS-tech/.claude/local-apache-logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 10 11:15:15.029637 2026] [mpm_winnt:notice] [pid 25484:tid 448] AH00455: Apache/2.4.71 (Win64) PHP/8.4.28 configured -- resuming normal operations
+[Thu Dec 10 11:15:15.029637 2026] [mpm_winnt:notice] [pid 25484:tid 448] AH00456: Apache Lounge VS18 Server built: Nov 11 2026 08:56:23
+[Thu Dec 10 11:15:15.029637 2026] [core:notice] [pid 25484:tid 448] AH00094: Command line: 'D:/xampp/apache/bin/httpd.exe -d D:/xampp/apache -f D:/xampp/htdocs/CS-tech/CS-tech/.claude/local-httpd.conf'
+[Thu Dec 10 11:15:15.037618 2026] [mpm_winnt:notice] [pid 25484:tid 448] AH00418: Parent: Created child process 14736
+[Thu Dec 10 11:15:16.286048 2026] [mpm_winnt:notice] [pid 14736:tid 452] AH00354: Child: Starting 64 worker threads.
+[Thu Dec 10 11:15:27.749504 2026] [authz_core:error] [pid 14736:tid 1172] [client 127.0.0.1:62841] AH01630: client denied by server configuration: D:/xampp/htdocs/CS-tech/CS-tech/mail/mail-config.php

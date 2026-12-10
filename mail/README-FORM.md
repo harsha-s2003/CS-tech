@@ -30,16 +30,19 @@ Saving takes about 3-5 seconds; the button shows "Submitting..." meanwhile.
 
 | File | What it does |
 |---|---|
-| `mail/mail-config.php` | **Settings**: sheet URL and secret, email on/off, recipients, SMTP account and password, subjects. The only file to edit. |
+| `mail/mail-config.php` | **Settings**: sheet URL and secret, email on/off, recipients, SMTP account and password, subjects. |
+| `mail/smtp-config.php` | **Email settings** (SMTP account and password, sender, recipients, BCC, subjects). Overrides the email settings of `mail-config.php`; never the sheet. Not in git: create it from `smtp-config.example.php`. |
+| `mail/smtp-config.example.php` | The same file without the password (in git): the template for `smtp-config.php`. |
 | `mail/send-enquiry.php` | Receives the form, checks it, saves it in the sheet, emails it if switched on (answers `success` / `error`). |
 | `mail/google-apps-script.js` | A copy of the code that runs inside the sheet (*Extensions > Apps Script*). Changing this file changes nothing by itself: see "Change the Apps Script" below. |
 | `js/enquiry-form.js` | Sends the form in the background and shows "Submitting...", then opens the Thank You page (or shows the red error message). Loaded on every page from `includes/header.html`. |
 | `thank-you.html` | The Thank You page shown after a successful submit. |
 | `PHPMailer/` | The email library (version 7.2.0). Only `PHPMailer/src/` is used. |
 
-`mail-config.php` holds the sheet secret and the email password: it cannot be opened in a browser
-(blocked twice), and it is in `.gitignore` so it never goes to GitHub. Keep secrets there, never in
-`send-enquiry.php` (that file is in git). Upload it to the server together with the site.
+`mail-config.php` and `smtp-config.php` hold the sheet secret and the email password: they cannot be
+opened in a browser (blocked twice), and they are in `.gitignore` so they never go to GitHub. Keep secrets
+there, never in `send-enquiry.php` (that file is in git). Upload them to the server together with the
+site (or create `smtp-config.php` there from the example).
 
 ## The sheet
 
@@ -99,8 +102,22 @@ deployed (*Manage deployments > New version*). The script's own log: *Apps Scrip
 
 ## Email (optional)
 
-Off by default: `'send_email' => false`. With `true`, every lead is also emailed to the `'to'` list,
-and the visitor gets the Thank You page if the sheet or the email worked.
+Off by default: `'send_email' => false`. With `true`, every lead is also emailed to the `'to'` list
+(and the optional `'bcc'` list), and the visitor gets the Thank You page if the sheet or the email worked.
+
+- **SMTP settings: `mail/smtp-config.php`.** It holds only the email keys (`send_email`, `smtp_*`,
+  `from_*`, `to`, `bcc`, `subject_*`); its values override the email keys of `mail-config.php`, and it can
+  never change `sheet_url` / `sheet_secret`. Without the file, the email settings in `mail-config.php` are
+  used (email off by default) and the sheet works as before.
+- **New server or PC:** copy `mail/smtp-config.example.php` to `mail/smtp-config.php` (cPanel File Manager:
+  *Copy*, then *Edit*) and replace `CHANGE-ME` with the SMTP password. Check it is blocked:
+  `https://cstech.ai/mail/smtp-config.php` must answer 404/403.
+- The sheet is always saved first; the email is sent afterwards and on its own. If the email fails the
+  lead is still in the sheet, and the reason is logged as `email not sent (ENQ-...) - ...`.
+- The email is HTML (contact details, the enquiry, submission details and a reference `ENQ-date-code`).
+  The visitor's address is the Reply-To, so "Reply" answers the visitor.
+- The same enquiry submitted twice within 10 minutes is emailed once (log: `duplicate enquiry`); the
+  sheet still gets each submission, as before.
 
 - `'smtp_servers'` are tried in order. Each needs `tls://` (port 587) or `ssl://` (port 465) in front;
   a server written without one gets `tls://`, so the password is never sent unencrypted.

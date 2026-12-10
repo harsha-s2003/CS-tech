@@ -6,3 +6,4 @@ seo-migration/local-apache/logs/
 
 # Website form email settings: contains the SMTP password - never commit
 mail/mail-config.php
+mail/smtp-config.php

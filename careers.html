@@ -132,7 +132,7 @@
                     <p class="section-eyebrow"><span class="eyebrow-bar"></span>JOIN OUR TEAM</p>
                     <h2 class="section-title mb-0">Current Openings</h2>
                 </div>
-                <p class="career-count mb-0"><strong id="career-count">51</strong> open roles</p>
+                <p class="career-count mb-0"><strong id="career-count">40</strong> open roles</p>
             </div>
 
             <div class="career-tools">
@@ -141,17 +141,17 @@
                     <input type="search" id="career-search" placeholder="Search by role or location"
                         aria-label="Search openings">
                 </div>
+                <!-- Counts are filled in by js/careers.js from the jobs below; a chip with no jobs is hidden -->
                 <div class="career-chips">
-                    <button type="button" class="career-chip active" data-filter="all">All <small>51</small></button>
-                    <button type="button" class="career-chip" data-filter="chennai">Chennai <small>22</small></button>
-                    <button type="button" class="career-chip" data-filter="pune">Pune <small>11</small></button>
-                    <button type="button" class="career-chip" data-filter="nagpur">Nagpur <small>7</small></button>
-                    <button type="button" class="career-chip" data-filter="mumbai">Mumbai <small>4</small></button>
-                    <button type="button" class="career-chip" data-filter="delhi">Delhi-NCR <small>2</small></button>
-                    <button type="button" class="career-chip" data-filter="bangalore">Bangalore
-                        <small>2</small></button>
-                    <button type="button" class="career-chip" data-filter="mp">Madhya Pradesh <small>2</small></button>
-                    <button type="button" class="career-chip" data-filter="usa">USA <small>6</small></button>
+                    <button type="button" class="career-chip active" data-filter="all" aria-pressed="true">All <small>40</small></button>
+                    <button type="button" class="career-chip" data-filter="chennai" aria-pressed="false">Chennai <small>18</small></button>
+                    <button type="button" class="career-chip" data-filter="pune" aria-pressed="false">Pune <small>8</small></button>
+                    <button type="button" class="career-chip" data-filter="nagpur" aria-pressed="false">Nagpur <small>6</small></button>
+                    <button type="button" class="career-chip" data-filter="mumbai" aria-pressed="false">Mumbai <small>4</small></button>
+                    <button type="button" class="career-chip" data-filter="delhi" aria-pressed="false">Delhi-NCR <small>1</small></button>
+                    <button type="button" class="career-chip" data-filter="bangalore" aria-pressed="false">Bangalore <small>1</small></button>
+                    <button type="button" class="career-chip" data-filter="mp" aria-pressed="false" hidden>Madhya Pradesh <small>0</small></button>
+                    <button type="button" class="career-chip" data-filter="usa" aria-pressed="false">USA <small>5</small></button>
                 </div>
             </div>
 

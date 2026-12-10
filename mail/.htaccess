@@ -3,3 +3,7 @@
 <Files "mail-config.php">
     Require all denied
 </Files>
+# Same for the SMTP settings (email password) and their example
+<FilesMatch "^smtp-config(\.example)?\.php$">
+    Require all denied
+</FilesMatch>
